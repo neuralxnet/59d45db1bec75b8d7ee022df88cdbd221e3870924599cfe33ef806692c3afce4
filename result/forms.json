@@ -611506,5 +611506,61 @@
         "required": false
       }
     ]
+  },
+  {
+    "url": "https://jobs.aegeanair.com",
+    "action": "https://jobs.aegeanair.com/search/",
+    "method": "get",
+    "fields": [
+      {
+        "type": "hidden",
+        "name": "createNewAlert",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "type": "text",
+        "name": "q",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "type": "submit",
+        "name": "",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      }
+    ]
+  },
+  {
+    "url": "https://jobs.aegeanair.com",
+    "action": "https://jobs.aegeanair.com/search/",
+    "method": "get",
+    "fields": [
+      {
+        "type": "hidden",
+        "name": "createNewAlert",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "type": "text",
+        "name": "q",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "type": "submit",
+        "name": "",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      }
+    ]
   }
 ]
