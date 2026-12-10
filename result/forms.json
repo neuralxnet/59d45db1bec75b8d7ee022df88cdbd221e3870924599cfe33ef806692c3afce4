@@ -611562,5 +611562,19 @@
         "required": false
       }
     ]
+  },
+  {
+    "url": "https://blog.myfitnesspal.com",
+    "action": "https://blog.myfitnesspal.com/",
+    "method": "get",
+    "fields": [
+      {
+        "type": "search",
+        "name": "s",
+        "id": "elementor-search-form-c3c87aa",
+        "placeholder": "Search...",
+        "required": false
+      }
+    ]
   }
 ]
