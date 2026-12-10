@@ -611576,5 +611576,131 @@
         "required": false
       }
     ]
+  },
+  {
+    "url": "https://news.myfitnesspal.com",
+    "action": "https://news.myfitnesspal.com/",
+    "method": "get",
+    "fields": [
+      {
+        "type": "search",
+        "name": "s",
+        "id": "search-09bbbcb",
+        "placeholder": "Search all posts",
+        "required": false
+      },
+      {
+        "type": "hidden",
+        "name": "e_search_props",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      }
+    ]
+  },
+  {
+    "url": "https://news.myfitnesspal.com",
+    "action": "https://news.myfitnesspal.com/",
+    "method": "get",
+    "fields": [
+      {
+        "type": "search",
+        "name": "s",
+        "id": "search-09bbbcb",
+        "placeholder": "Search all posts",
+        "required": false
+      },
+      {
+        "type": "hidden",
+        "name": "e_search_props",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      }
+    ]
+  },
+  {
+    "url": "https://news.myfitnesspal.com",
+    "action": "https://news.myfitnesspal.com/",
+    "method": "post",
+    "fields": [
+      {
+        "type": "hidden",
+        "name": "post_id",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "type": "hidden",
+        "name": "form_id",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "type": "hidden",
+        "name": "referer_title",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "type": "hidden",
+        "name": "queried_id",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "type": "email",
+        "name": "form_fields[email]",
+        "id": "form-field-email",
+        "placeholder": "Enter email here",
+        "required": true
+      }
+    ]
+  },
+  {
+    "url": "https://news.myfitnesspal.com",
+    "action": "https://news.myfitnesspal.com/",
+    "method": "get",
+    "fields": [
+      {
+        "type": "search",
+        "name": "s",
+        "id": "search-3e7a2ae",
+        "placeholder": "Search all posts",
+        "required": false
+      },
+      {
+        "type": "hidden",
+        "name": "e_search_props",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      }
+    ]
+  },
+  {
+    "url": "https://news.myfitnesspal.com",
+    "action": "https://news.myfitnesspal.com/",
+    "method": "get",
+    "fields": [
+      {
+        "type": "search",
+        "name": "s",
+        "id": "search-7e7d639",
+        "placeholder": "Search all posts",
+        "required": false
+      },
+      {
+        "type": "hidden",
+        "name": "e_search_props",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      }
+    ]
   }
 ]
