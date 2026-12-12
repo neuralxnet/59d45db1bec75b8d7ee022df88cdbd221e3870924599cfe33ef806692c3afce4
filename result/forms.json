@@ -611702,5 +611702,26 @@
         "required": false
       }
     ]
+  },
+  {
+    "url": "http://upwork.com",
+    "action": "https://www.upwork.com/nx/search/talent/",
+    "method": "get",
+    "fields": [
+      {
+        "type": "hidden",
+        "name": "nbs",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "type": "search",
+        "name": "q",
+        "id": "",
+        "placeholder": "Search",
+        "required": false
+      }
+    ]
   }
 ]
