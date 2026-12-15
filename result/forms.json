@@ -611723,5 +611723,40 @@
         "required": false
       }
     ]
+  },
+  {
+    "url": "https://mytravel.aegeanair.com",
+    "action": "https://mytravel.aegeanair.com/Authorized",
+    "method": "post",
+    "fields": [
+      {
+        "type": "hidden",
+        "name": "__RequestVerificationToken",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      }
+    ]
+  },
+  {
+    "url": "https://mytravel.aegeanair.com",
+    "action": "https://mytravel.aegeanair.com/OtherLogin",
+    "method": "post",
+    "fields": [
+      {
+        "type": "email",
+        "name": "email",
+        "id": "",
+        "placeholder": "Email address",
+        "required": true
+      },
+      {
+        "type": "hidden",
+        "name": "__RequestVerificationToken",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      }
+    ]
   }
 ]
