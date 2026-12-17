@@ -611758,5 +611758,19 @@
         "required": false
       }
     ]
+  },
+  {
+    "url": "https://anzscts.registry.org.au",
+    "action": "https://anzscts.registry.org.au/Home/IndexHome",
+    "method": "post",
+    "fields": [
+      {
+        "type": "submit",
+        "name": "",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      }
+    ]
   }
 ]
