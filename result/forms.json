@@ -614789,5 +614789,104 @@
         "required": true
       }
     ]
+  },
+  {
+    "url": "https://www.insurekidsnow.gov",
+    "action": "https://www.insurekidsnow.gov/search/content",
+    "method": "get",
+    "fields": [
+      {
+        "type": "search",
+        "name": "keys",
+        "id": "extended-search-field-small",
+        "placeholder": "Enter Keyword",
+        "required": false
+      }
+    ]
+  },
+  {
+    "url": "https://www.insurekidsnow.gov",
+    "action": "https://www.insurekidsnow.gov/find-a-dentist",
+    "method": "get",
+    "fields": [
+      {
+        "type": "select-one",
+        "name": "state",
+        "id": "widget-state",
+        "placeholder": "",
+        "required": true,
+        "options": [
+          "\n              Select a State\n            ",
+          "AL",
+          "AK",
+          "AZ",
+          "AR",
+          "CA",
+          "CO",
+          "CT",
+          "DE",
+          "DC",
+          "FL",
+          "GA",
+          "HI",
+          "ID",
+          "IL",
+          "IN",
+          "IA",
+          "KS",
+          "KY",
+          "LA",
+          "ME",
+          "MD",
+          "MA",
+          "MI",
+          "MN",
+          "MS",
+          "MO",
+          "MT",
+          "NE",
+          "NV",
+          "NH",
+          "NJ",
+          "NM",
+          "NY",
+          "NC",
+          "ND",
+          "OH",
+          "OK",
+          "OR",
+          "PA",
+          "RI",
+          "SC",
+          "SD",
+          "TN",
+          "TX",
+          "UT",
+          "VT",
+          "VA",
+          "WA",
+          "WV",
+          "WI",
+          "WY"
+        ]
+      },
+      {
+        "type": "select-one",
+        "name": "benefit_plan",
+        "id": "benefit-plan",
+        "placeholder": "",
+        "required": true,
+        "options": [
+          "Benefit Plan"
+        ]
+      },
+      {
+        "type": "text",
+        "name": "location",
+        "id": "location",
+        "placeholder": "Search by Address, Zip Code",
+        "required": false
+      }
+    ]
   }
 ]
